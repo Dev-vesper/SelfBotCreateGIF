@@ -1,0 +1,4 @@
+telethon
+Pillow
+arabic_reshaper
+python-bidi
